@@ -1,7 +1,11 @@
-import { Link, useRoute } from "wouter";
+import { Link, useRoute, useLocation } from "wouter";
 import { intents } from "@/data/intents";
 
 export function IntentNav() {
+  const [location] = useLocation();
+  const activeIntent =
+    intents.find((intent) => intent.path === location) ?? intents[0];
+
   return (
     <nav
       aria-label="Estate planning campaigns"
@@ -13,6 +17,19 @@ export function IntentNav() {
             <NavItem key={intent.slug} intent={intent} />
           ))}
         </ul>
+      </div>
+      <div className="border-t border-white/10 bg-[hsl(var(--navy))]">
+        <div className="mx-auto flex max-w-7xl items-center gap-2 px-5 py-2">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/40">
+            URL
+          </span>
+          <span
+            data-testid="text-active-url"
+            className="font-mono text-xs font-medium tracking-wide text-[hsl(var(--gold))]"
+          >
+            {activeIntent.path}
+          </span>
+        </div>
       </div>
     </nav>
   );
