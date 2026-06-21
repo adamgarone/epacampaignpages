@@ -113,7 +113,7 @@ export const intents: IntentPage[] = [
     },
     why: {
       eyebrow: "Why this matters",
-      heading: "Most new parents mean to get to it. Most never do.",
+      heading: "Most new parents mean to create an estate plan. Most never do.",
       body: "An estate plan is not something that can wait — it's the decision that determines who raises your child if something happens to you. Without a named guardian, a court decides. Without a trust, your assets could be tied up in court for months while your family waits.\n\nThe good news: you can easily protect against this starting right now.",
     },
     faq: {
