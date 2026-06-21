@@ -50,7 +50,7 @@ export interface IntentPage {
   seoTitle: string;
   seoDescription: string;
   hero: HeroContent;
-  why?: WhyContent;
+  why: WhyContent;
   quote: Quote;
   faq?: FaqContent;
   finalCta: FinalCta;
@@ -61,6 +61,14 @@ const defaultChecklist = [
   "No office visit required",
   "Complete in 2-4 evenings",
 ];
+
+function placeholderWhy(): WhyContent {
+  return {
+    eyebrow: "Why this matters",
+    heading: "Placeholder heading — replace with this page's copy",
+    body: "Placeholder copy — replace this with this page's \"why this matters\" copy when you review the page.",
+  };
+}
 
 function placeholderFaq(heading: string): FaqContent {
   return {
@@ -179,6 +187,7 @@ export const intents: IntentPage[] = [
       text: "Marriage is the moment your lives and your finances truly join together. As an estate planning attorney, I've seen couples assume the law will automatically protect their spouse — it often doesn't. A plan makes your wishes for each other clear, legal, and impossible to ignore.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq("Common questions newlyweds have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
@@ -215,6 +224,7 @@ export const intents: IntentPage[] = [
       text: "Your home is likely the biggest asset you'll ever own. As an estate planning attorney, I've watched families lose months and real money to probate over a house that a simple trust would have passed on instantly. Protecting it is one of the easiest wins in planning.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq("Common questions new homeowners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
@@ -251,6 +261,7 @@ export const intents: IntentPage[] = [
       text: "Some of the hardest moments I see come right after a death or a diagnosis, when a family is grieving and suddenly facing the court system instead of each other. As an estate planning attorney, I help you put the plan in place now so your loved ones are spared that later.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq(
       "Common questions families have about estate planning after a loss or diagnosis",
     ),
@@ -289,6 +300,7 @@ export const intents: IntentPage[] = [
       text: "I've advised business owners who built something remarkable, only to leave its future to chance. As an estate planning attorney, I make sure the business you worked so hard to build passes on the way you intend — without disputes, delays, or a forced sale.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq("Common questions business owners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
@@ -325,6 +337,7 @@ export const intents: IntentPage[] = [
       text: "I review a lot of DIY estate plans, and too many have gaps the owner never sees coming — wrong signatures, untitled assets, clauses that won't hold up. As an estate planning attorney, my job is to catch what a template can't and give you a plan that actually works.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq(
       "Common questions about using a DIY service like Trust & Will versus working with an estate planning attorney",
     ),
@@ -363,6 +376,7 @@ export const intents: IntentPage[] = [
       text: "Retirement is when your estate plan matters most, and when an outdated one does the most damage. As an estate planning attorney, I help retirees update beneficiaries, trustees, and documents so the plan reflects the life you have now — not the one you had decades ago.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
+    why: placeholderWhy(),
     faq: placeholderFaq("Common questions retirees have about updating their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
