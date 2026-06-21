@@ -32,7 +32,7 @@ export const howItWorks = {
     },
     {
       number: "02",
-      title: "Message your attorney",
+      title: "Expert attorney oversight",
       body: "Get legal guidance directly from your attorney through our secure messaging system. Real answers, not automated responses.",
     },
     {
