@@ -171,7 +171,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Protect what you're building together.",
       subhead:
-        "You just got married. Make sure what you're building together is protected no matter what happens — with a complete estate plan reviewed by a licensed attorney.",
+        "Getting married is one of the most important moments to build an estate plan. Make sure what you are building together is protected and goes to each other no matter what happens.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Joint estate plan for couples",
