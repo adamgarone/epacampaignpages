@@ -60,6 +60,18 @@ const defaultChecklist = [
   "Complete in 2-4 evenings",
 ];
 
+function placeholderFaq(): FaqContent {
+  return {
+    eyebrow: "Common questions",
+    heading: "Questions about your estate plan",
+    items: Array.from({ length: 6 }, (_, i) => ({
+      question: `Placeholder question ${i + 1} — replace with this page's copy`,
+      answer:
+        "Placeholder answer — replace this with the final answer when you review this page.",
+    })),
+  };
+}
+
 export const intents: IntentPage[] = [
   {
     index: "01",
@@ -157,6 +169,7 @@ export const intents: IntentPage[] = [
       image: heroNewlyMarried,
       imageAlt: "Newly married couple relaxing together at home",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
@@ -188,6 +201,7 @@ export const intents: IntentPage[] = [
       image: heroHomeowners,
       imageAlt: "Couple holding the keys to their new home",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
@@ -219,6 +233,7 @@ export const intents: IntentPage[] = [
       image: heroAfterLoss,
       imageAlt: "An adult child comforting their elderly parent at home",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't wait for the right moment. You already know why this matters.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
@@ -250,6 +265,7 @@ export const intents: IntentPage[] = [
       image: heroBusinessOwners,
       imageAlt: "Confident small business owner in their workspace",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
@@ -281,6 +297,7 @@ export const intents: IntentPage[] = [
       image: heroDiySwitcher,
       imageAlt: "Person reviewing estate planning documents on a laptop at home",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't settle for a template. Get a plan a real attorney stands behind.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
@@ -312,6 +329,7 @@ export const intents: IntentPage[] = [
       image: heroRetirement,
       imageAlt: "Relaxed retired couple enjoying coffee on a sunny porch",
     },
+    faq: placeholderFaq(),
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
       subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
