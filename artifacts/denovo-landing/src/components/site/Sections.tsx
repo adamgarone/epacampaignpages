@@ -21,13 +21,10 @@ function Eyebrow({ children, tone = "gold" }: { children: string; tone?: "gold" 
   );
 }
 
-export function Hero({ eyebrow, hero }: { eyebrow: string; hero: HeroContent }) {
+export function Hero({ hero }: { hero: HeroContent }) {
   return (
     <section id="start" className="bg-[hsl(var(--navy))] text-white">
       <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
-        <p className="mb-6 text-xs font-semibold uppercase tracking-[0.18em] text-[hsl(var(--gold))]">
-          {eyebrow}
-        </p>
         <h1 className="font-display max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-tight md:text-7xl">
           {hero.headline}
         </h1>

@@ -25,7 +25,7 @@ export function LandingPage({ intent }: { intent: IntentPage }) {
     <div className="flex min-h-screen flex-col">
       <IntentNav />
       <main className="flex-1">
-        <Hero eyebrow={intent.eyebrow} hero={intent.hero} />
+        <Hero hero={intent.hero} />
         {intent.why && <WhyThisMatters why={intent.why} />}
         <AttorneyQuote />
         <AttorneyVideo />
