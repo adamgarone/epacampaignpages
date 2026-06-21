@@ -77,7 +77,8 @@ export const attorneyQuote: Quote = {
 
 export const attorneyVideo: VideoSection = {
   eyebrow: "Meet your attorney",
-  heading: "Every plan is personally reviewed by a licensed estate planning attorney",
+  heading:
+    "Every plan is personally reviewed by <EPA Name>, a licensed estate planning attorney in <State>",
   placeholder: "Attorney video — paste YouTube URL below",
   youtubeUrl: null,
 };
