@@ -187,7 +187,11 @@ export const intents: IntentPage[] = [
       text: "Marriage is the moment your lives and your finances truly join together. As an estate planning attorney, I've seen couples assume the law will automatically protect their spouse — it often doesn't. A plan makes your wishes for each other clear, legal, and impossible to ignore.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "Most couples spend months planning the wedding. Most spend no time on their estate plan.",
+      body: "Placeholder copy — replace this with this page's \"why this matters\" copy when you review the page.",
+    },
     faq: {
       eyebrow: "Common questions",
       heading: "Common questions newlyweds have about their estate plan",
