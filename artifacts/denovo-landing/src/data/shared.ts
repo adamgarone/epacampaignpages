@@ -65,7 +65,7 @@ export const whatYouGet = {
     },
     {
       title: "Healthcare directive",
-      body: "Documents your medical wishes so your family does not have to guess.",
+      body: "Documents your final medical wishes if you're unable to communicate them so your family does not have to guess.",
     },
   ] satisfies PlanDocument[],
 };
