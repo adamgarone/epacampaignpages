@@ -83,7 +83,7 @@ export const intents: IntentPage[] = [
     seoDescription:
       "Protect your child from day one with a complete estate plan reviewed by a licensed attorney. Name a guardian, avoid probate, and finish in a few evenings.",
     hero: {
-      headline: "Protect your child from day one.",
+      headline: "Protect your children's future.",
       subhead:
         "You became a parent. Now make sure your child is protected no matter what happens — with a complete estate plan reviewed by a licensed attorney.",
       checklist: [
