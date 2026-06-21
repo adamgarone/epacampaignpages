@@ -33,7 +33,7 @@ export const howItWorks = {
     {
       number: "02",
       title: "Expert attorney oversight",
-      body: "Get legal guidance directly from your attorney through our secure messaging system. Real answers, not automated responses.",
+      body: "Get legal guidance directly from your attorney when you need it. Real answers, real expertise, real life experience.",
     },
     {
       number: "03",
