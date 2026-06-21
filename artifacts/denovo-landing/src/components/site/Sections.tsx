@@ -82,9 +82,9 @@ export function WhyThisMatters({ why }: { why: WhyContent }) {
 export function AttorneyQuote() {
   return (
     <section className="bg-[hsl(var(--navy))] text-white">
-      <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 px-6 py-16 md:flex-row md:px-10 md:py-20">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-6 py-16 md:grid-cols-[0.8fr_1.2fr] md:gap-14 md:px-10 md:py-20">
         <div
-          className="flex h-32 w-32 flex-none items-center justify-center rounded-full border-2 border-dashed border-[hsl(var(--gold)/0.6)] text-center text-xs font-medium uppercase tracking-wide text-[hsl(var(--gold))]"
+          className="flex aspect-[4/5] w-full items-center justify-center rounded-2xl border-2 border-dashed border-[hsl(var(--gold)/0.5)] bg-white/5 text-center text-xs font-medium uppercase tracking-wide text-[hsl(var(--gold))]"
           aria-hidden="true"
         >
           + Add Photo
