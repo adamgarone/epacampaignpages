@@ -37,7 +37,7 @@ export const howItWorks = {
     },
     {
       number: "03",
-      title: "Receive your final plan",
+      title: "Confidence in your final plan",
       body: "Every plan is professionally reviewed and signed off by your attorney before it is complete.",
     },
   ] satisfies Step[],
