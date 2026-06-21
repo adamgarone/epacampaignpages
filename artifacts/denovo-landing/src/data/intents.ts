@@ -154,7 +154,7 @@ export const intents: IntentPage[] = [
     },
     finalCta: {
       heading: "Don't wait for the right moment. For new parents, this is it.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my family estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -191,7 +191,7 @@ export const intents: IntentPage[] = [
     faq: placeholderFaq("Common questions newlyweds have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start our estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -228,7 +228,7 @@ export const intents: IntentPage[] = [
     faq: placeholderFaq("Common questions new homeowners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -267,7 +267,7 @@ export const intents: IntentPage[] = [
     ),
     finalCta: {
       heading: "Don't wait for the right moment. You already know why this matters.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -304,7 +304,7 @@ export const intents: IntentPage[] = [
     faq: placeholderFaq("Common questions business owners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -343,7 +343,7 @@ export const intents: IntentPage[] = [
     ),
     finalCta: {
       heading: "Don't settle for a template. Get a plan a real attorney stands behind.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
     },
@@ -380,7 +380,7 @@ export const intents: IntentPage[] = [
     faq: placeholderFaq("Common questions retirees have about updating their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
-      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
     },
