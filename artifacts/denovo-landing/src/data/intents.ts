@@ -188,7 +188,42 @@ export const intents: IntentPage[] = [
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: placeholderWhy(),
-    faq: placeholderFaq("Common questions newlyweds have about their estate plan"),
+    faq: {
+      eyebrow: "Common questions",
+      heading: "Common questions newlyweds have about their estate plan",
+      items: [
+        {
+          question: "Does getting married automatically mean my spouse inherits everything if I die?",
+          answer:
+            "Getting married does not automatically protect your spouse the way most couples assume. Without a will or trust in place, your state's laws determine what happens to your assets and those laws vary significantly. In some states, the law may split assets between a surviving spouse and children from a previous relationship, or other relatives, even if that was never your intention. A joint revocable living trust is the most direct way to ensure everything you are building together goes to each other — clearly, legally, and without a court deciding for you.",
+        },
+        {
+          question: "Can my spouse make financial or medical decisions for me in an emergency — even though we're married?",
+          answer:
+            "Marriage alone does not grant your spouse the legal authority to act on your behalf. If you become incapacitated before your estate plan is complete, your spouse would not have the legal authority to make medical decisions for you even though you are married. Without a durable power of attorney, a hospital may refuse your spouse access to your accounts or medical information. Without a healthcare directive, doctors are not legally required to follow your spouse's wishes about your treatment. Two documents — a durable power of attorney and a healthcare directive solve both problems completely.",
+        },
+        {
+          question: "What happens to our estate plan when we have children — do we need a new one?",
+          answer:
+            "You do not need to start from scratch, but you do need to make meaningful additions. When children arrive, the most critical new element is a guardianship designation — the legal document that names who raises your child if both parents die. Without it, a court decides, with no input from you. A revocable living trust also needs to be updated to specify how and when your children inherit, and who manages those assets as trustee until they are old enough to do so themselves. The strongest estate plans are built for where a couple is going, not just where they are today.",
+        },
+        {
+          question: "What happens to my pre-marital assets — my savings, investments, or property I owned before the wedding?",
+          answer:
+            "Pre-marital assets such as savings, investments, property, or inheritances you brought into the marriage do not automatically become joint property, and they are not automatically protected for your spouse if you die. Without an estate plan, those assets are still subject to your state's laws, which may direct them in ways you never intended. A revocable living trust lets you make explicit decisions about pre-marital assets: what goes to your spouse, what is held separately, and how any future children factor in. It is not just about your own assets either — if you are named in a parent's trust or expecting an inheritance, those details need to be part of the conversation too.",
+        },
+        {
+          question: "Do we need separate wills, or can married couples share one estate plan?",
+          answer:
+            "Each spouse needs their own individual documents — but a couple typically builds around a shared structure. A joint will allows two people to create and sign one document, but joint wills are not common because they can only be modified while both spouses are alive, which creates significant complications when one spouse outlives the other. The more effective approach for most couples is a joint revocable living trust — a single trust that holds shared assets and governs distribution — combined with individual pour-over wills, powers of attorney, and healthcare directives for each spouse. This structure gives you shared control of what you're building together and individual protection for each of you personally.",
+        },
+        {
+          question: "How soon after getting married should we create an estate plan?",
+          answer:
+            "As soon as possible — ideally within the first year of marriage. Many couples forget to update beneficiary designations or legal documents after the wedding, and those details can make a significant difference. Life insurance policies, 401(k)s, and IRAs pass to whoever is named as beneficiary — regardless of what your will says. If you never updated those designations after getting married, your spouse may not inherit them at all. Beyond beneficiaries, the earlier a couple creates a joint estate plan, the more control they have over decisions that grow more complex over time: buying a home, starting a family, building a business. Peace of mind is the top motivator for starting an estate plan, especially among women — and that peace of mind is available the moment the plan is complete, not years from now.",
+        },
+      ],
+    },
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
