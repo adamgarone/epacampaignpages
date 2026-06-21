@@ -190,7 +190,7 @@ export const intents: IntentPage[] = [
     why: {
       eyebrow: "Why this matters",
       heading: "Most couples spend months planning the wedding. Most spend no time on their estate plan.",
-      body: "Marriage is one of the most significant legal events of your life, and the law does not automatically update to reflect your intentions should something happen. Without a will or trust, your state decides who inherits your assets, who controls your finances if you're incapacitated, who raises your children if you cannot, who makes final health care decisions. An estate plan does not require a fortune. It requires a decision to proect each other, to make your intentions legal before life makes them irrelevant.",
+      body: "Marriage is one of the most significant legal events of your life, and the law does not automatically update to reflect your intentions should something happen. Without a will or trust, your state decides who inherits your assets, who controls your finances if you're incapacitated, who raises your children if you cannot, and who makes any final health care decisions. An estate plan does not require a fortune. It requires a decision to proect each other, to make your intentions legal before life makes them irrelevant.",
     },
     faq: {
       eyebrow: "Common questions",
