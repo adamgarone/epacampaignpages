@@ -28,7 +28,7 @@ export const howItWorks = {
     {
       number: "01",
       title: "Build your plan online",
-      body: "Answer guided questions at your pace — nights, nap times, weekends. No office visits required.",
+      body: "Answer guided questions to create your estate plan on your time.",
     },
     {
       number: "02",
