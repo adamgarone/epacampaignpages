@@ -23,7 +23,7 @@ export interface VideoSection {
 
 export const howItWorks = {
   eyebrow: "How it works",
-  heading: "Three steps. Attorney-guided. Done at your pace.",
+  heading: "Three steps. Attorney guided and approved. Done at your pace and when it suits you.",
   steps: [
     {
       number: "01",
