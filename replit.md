@@ -23,7 +23,7 @@ A set of 7 SEO/LLM-optimized landing pages for DeNovo, one per behavioral-intent
 ## Where things live
 
 - All landing-page work is in `artifacts/denovo-landing` (Vite + React + wouter, light-mode only).
-- `src/data/intents.ts` — per-page content (hero, optional why/faq, final CTA, SEO). Source of truth for copy. Edit here to change page text.
+- `src/data/intents.ts` — per-page content (hero, why, quote, faq, final CTA, SEO). All section fields are required. Source of truth for copy. Edit here to change page text.
 - `src/data/shared.ts` — template content identical across all pages (how-it-works, what-you-get, attorney quote, attorney video).
 - `src/components/site/` — template sections, nav, footer, CTA buttons.
 - `src/pages/LandingPage.tsx` — composes the template from one `IntentPage`.
@@ -33,13 +33,13 @@ A set of 7 SEO/LLM-optimized landing pages for DeNovo, one per behavioral-intent
 ## Architecture decisions
 
 - One template, data-driven: every page renders from a single `IntentPage` object so template edits apply universally and copy edits stay in `intents.ts`.
-- `why` and `faq` sections are optional per page — pages 2-7 omit them gracefully until the user supplies copy, so no placeholder text is fabricated.
+- **Structure rule — all pages share the same blocks in the same order.** Every page renders the identical block sequence: IntentNav → Hero → WhyThisMatters → AttorneyQuote → AttorneyVideo → HowItWorks → WhatYouGet → Faq → FinalCtaSection. This is enforced two ways: (1) every per-page section field on the `IntentPage` interface is **required** (`hero`, `why`, `quote`, `faq`, `finalCta` — never optional), and (2) `LandingPage.tsx` renders every section **unconditionally** (no `{intent.x && ...}` guards). Do not add optional section fields or conditional section renders — pages may differ only in content, never in structure. Pages without final copy use the `placeholderWhy()` / `placeholderFaq()` helpers so the block still renders.
 - Client-side SPA (no SSR). Static SEO meta lives in `index.html`; per-route meta + JSON-LD is injected at runtime by `useSeo`.
 - Routing: `/` and `/estate-planning-new-parents` both render page 1; each campaign has its own slug route.
 
 ## Product
 
-7 behavioral-intent estate-planning landing pages with two CTAs ("Start my plan" + "Book a free consultation"), an intent tab nav, and shared trust sections. Page 1 (New Parent) has full copy incl. 6 FAQs; pages 2-7 have hero + shared sections pending user copy.
+7 behavioral-intent estate-planning landing pages with two CTAs ("Start my plan" + "Book a free consultation"), an intent tab nav, and shared trust sections. All pages share the same block structure (see Architecture decisions). Page 1 (New Parent) has full copy incl. 6 FAQs; pages 2-7 have full hero/quote copy plus placeholder `why`/`faq` blocks awaiting final copy.
 
 ## User preferences
 

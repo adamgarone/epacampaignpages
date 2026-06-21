@@ -17,7 +17,7 @@ export function LandingPage({ intent }: { intent: IntentPage }) {
     title: intent.seoTitle,
     description: intent.seoDescription,
     canonicalPath: intent.path,
-    faqItems: intent.faq?.items,
+    faqItems: intent.faq.items,
   });
 
   return (
@@ -30,7 +30,7 @@ export function LandingPage({ intent }: { intent: IntentPage }) {
         <AttorneyVideo />
         <HowItWorks />
         <WhatYouGet />
-        {intent.faq && <Faq faq={intent.faq} />}
+        <Faq faq={intent.faq} />
         <FinalCtaSection cta={intent.finalCta} />
       </main>
     </div>

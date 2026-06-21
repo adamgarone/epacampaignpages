@@ -52,7 +52,7 @@ export interface IntentPage {
   hero: HeroContent;
   why: WhyContent;
   quote: Quote;
-  faq?: FaqContent;
+  faq: FaqContent;
   finalCta: FinalCta;
 }
 
