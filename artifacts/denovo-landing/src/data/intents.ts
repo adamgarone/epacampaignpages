@@ -161,8 +161,8 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Joint estate plan for couples",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start our estate plan",
       secondaryCta: "Book a free consultation",
@@ -193,8 +193,8 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Keep your home out of probate",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
@@ -225,8 +225,8 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Get started today",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
@@ -259,8 +259,8 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Business succession built in",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
@@ -289,10 +289,10 @@ export const intents: IntentPage[] = [
       subhead:
         "You started a plan online. Have it reviewed — or replaced — by a real licensed estate planning attorney, not a template.",
       checklist: [
-        "Reviewed by a licensed attorney",
+        "Licensed attorney reviews every plan",
         "Real legal advice, not a template",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
@@ -325,8 +325,8 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Update beneficiaries and trustees",
+        "Create your plan online, on your time",
         "No office visit required",
-        "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
