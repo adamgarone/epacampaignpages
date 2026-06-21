@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ChevronDown, FileText, MessageSquare, Play } from "lucide-react";
+import { ChevronDown, FileText, Play } from "lucide-react";
 import type { HeroContent, WhyContent, FaqContent, FinalCta } from "@/data/intents";
 import {
   howItWorks,
@@ -8,18 +8,6 @@ import {
   attorneyVideo,
 } from "@/data/shared";
 import { CtaButtons } from "./CtaButtons";
-
-function Eyebrow({ children, tone = "gold" }: { children: string; tone?: "gold" | "navy" }) {
-  return (
-    <p
-      className={`mb-4 text-xs font-semibold uppercase tracking-[0.18em] ${
-        tone === "gold" ? "text-[hsl(var(--gold))]" : "text-[hsl(var(--gold-deep))]"
-      }`}
-    >
-      {children}
-    </p>
-  );
-}
 
 export function Hero({ hero }: { hero: HeroContent }) {
   return (
@@ -69,7 +57,6 @@ export function WhyThisMatters({ why }: { why: WhyContent }) {
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-4xl px-6 py-20 md:px-10 md:py-24">
-        <Eyebrow tone="navy">{why.eyebrow}</Eyebrow>
         <h2 className="font-display text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {why.heading}
         </h2>
@@ -109,7 +96,6 @@ export function AttorneyVideo() {
   return (
     <section className="bg-[hsl(var(--cream))]">
       <div className="mx-auto max-w-5xl px-6 py-20 md:px-10 md:py-24">
-        <Eyebrow tone="navy">{attorneyVideo.eyebrow}</Eyebrow>
         <h2 className="font-display max-w-3xl text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {attorneyVideo.heading}
         </h2>
@@ -144,7 +130,6 @@ export function HowItWorks() {
   return (
     <section className="bg-[hsl(var(--cream))]">
       <div className="mx-auto max-w-7xl px-6 pb-24 md:px-10">
-        <Eyebrow tone="navy">{howItWorks.eyebrow}</Eyebrow>
         <h2 className="font-display text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {howItWorks.heading}
         </h2>
@@ -173,7 +158,6 @@ export function WhatYouGet() {
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-24">
-        <Eyebrow tone="navy">{whatYouGet.eyebrow}</Eyebrow>
         <h2 className="font-display text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {whatYouGet.heading}
         </h2>
@@ -203,7 +187,6 @@ export function Faq({ faq }: { faq: FaqContent }) {
   return (
     <section className="bg-white">
       <div className="mx-auto max-w-4xl px-6 py-20 md:px-10 md:py-24">
-        <Eyebrow tone="navy">{faq.eyebrow}</Eyebrow>
         <h2 className="font-display text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {faq.heading}
         </h2>
@@ -271,10 +254,6 @@ export function FinalCtaSection({ cta }: { cta: FinalCta }) {
           secondaryLabel={cta.secondaryCta}
           variant="final"
         />
-        <p className="mt-8 flex items-center justify-center gap-2 text-xs uppercase tracking-wide text-white/45">
-          <MessageSquare className="h-4 w-4" aria-hidden="true" />
-          No obligation. Talk to a licensed attorney before you start.
-        </p>
       </div>
     </section>
   );
