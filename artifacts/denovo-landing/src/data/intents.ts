@@ -184,7 +184,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Newly married couple relaxing together at home",
     },
     quote: {
-      text: "Marriage is the moment your lives and your finances truly join together. As an estate planning attorney, I've seen couples assume the law will automatically protect their spouse — it often doesn't. A plan makes your wishes for each other clear, legal, and impossible to ignore.",
+      text: "Marriage is the moment your lives and your finances truly join together. As a husband and an estate planning attorney, I'd never leave the what if scenario to chance. I've seen couples assume the law will automatically protect their spouse and sometimes it doesn't. An estate plan makes your wishes for each other clear, legal, and impossible to ignore.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
