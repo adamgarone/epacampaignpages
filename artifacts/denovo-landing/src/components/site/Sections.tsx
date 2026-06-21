@@ -1,12 +1,8 @@
 import { useState } from "react";
 import { ChevronDown, FileText, Play } from "lucide-react";
 import type { HeroContent, WhyContent, FaqContent, FinalCta } from "@/data/intents";
-import {
-  howItWorks,
-  whatYouGet,
-  attorneyQuote,
-  attorneyVideo,
-} from "@/data/shared";
+import type { Quote } from "@/data/shared";
+import { howItWorks, whatYouGet, attorneyVideo } from "@/data/shared";
 import { CtaButtons } from "./CtaButtons";
 
 export function Hero({ hero }: { hero: HeroContent }) {
@@ -79,7 +75,7 @@ export function WhyThisMatters({ why }: { why: WhyContent }) {
   );
 }
 
-export function AttorneyQuote() {
+export function AttorneyQuote({ quote }: { quote: Quote }) {
   return (
     <section className="bg-[hsl(var(--navy))] text-white">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-6 py-16 md:grid-cols-[0.8fr_1.2fr] md:gap-14 md:px-10 md:py-20">
@@ -91,10 +87,10 @@ export function AttorneyQuote() {
         </div>
         <figure>
           <blockquote className="text-xl font-medium italic leading-relaxed text-white/90 md:text-2xl">
-            &ldquo;{attorneyQuote.text}&rdquo;
+            &ldquo;{quote.text}&rdquo;
           </blockquote>
           <figcaption className="mt-5 text-sm font-semibold uppercase tracking-wide text-[hsl(var(--gold))]">
-            {attorneyQuote.author}
+            {quote.author}
           </figcaption>
         </figure>
       </div>

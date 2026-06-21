@@ -5,6 +5,7 @@ import heroAfterLoss from "@assets/generated_images/hero-after-loss.png";
 import heroBusinessOwners from "@assets/generated_images/hero-business-owners.png";
 import heroDiySwitcher from "@assets/generated_images/hero-diy-switcher.png";
 import heroRetirement from "@assets/generated_images/hero-retirement.png";
+import type { Quote } from "@/data/shared";
 
 export interface HeroContent {
   headline: string;
@@ -50,6 +51,7 @@ export interface IntentPage {
   seoDescription: string;
   hero: HeroContent;
   why?: WhyContent;
+  quote: Quote;
   faq?: FaqContent;
   finalCta: FinalCta;
 }
@@ -96,6 +98,10 @@ export const intents: IntentPage[] = [
       secondaryCta: "Book a free consultation",
       image: heroNewParents,
       imageAlt: "New parents holding their sleeping newborn at home",
+    },
+    quote: {
+      text: "As a father and an estate planning attorney I know the importance of having a plan to protect my kids future. I've seen the turmoil created when there's no plan in place - the cost, the time, the anguish when courts are making decisions for a family they don't know.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
       eyebrow: "Why this matters",
@@ -169,6 +175,10 @@ export const intents: IntentPage[] = [
       image: heroNewlyMarried,
       imageAlt: "Newly married couple relaxing together at home",
     },
+    quote: {
+      text: "Marriage is the moment your lives and your finances truly join together. As an estate planning attorney, I've seen couples assume the law will automatically protect their spouse — it often doesn't. A plan makes your wishes for each other clear, legal, and impossible to ignore.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
+    },
     faq: placeholderFaq("Common questions newlyweds have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
@@ -201,6 +211,10 @@ export const intents: IntentPage[] = [
       image: heroHomeowners,
       imageAlt: "Couple holding the keys to their new home",
     },
+    quote: {
+      text: "Your home is likely the biggest asset you'll ever own. As an estate planning attorney, I've watched families lose months and real money to probate over a house that a simple trust would have passed on instantly. Protecting it is one of the easiest wins in planning.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
+    },
     faq: placeholderFaq("Common questions new homeowners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
@@ -232,6 +246,10 @@ export const intents: IntentPage[] = [
       secondaryCta: "Book a free consultation",
       image: heroAfterLoss,
       imageAlt: "An adult child comforting their elderly parent at home",
+    },
+    quote: {
+      text: "Some of the hardest moments I see come right after a death or a diagnosis, when a family is grieving and suddenly facing the court system instead of each other. As an estate planning attorney, I help you put the plan in place now so your loved ones are spared that later.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     faq: placeholderFaq(
       "Common questions families have about estate planning after a loss or diagnosis",
@@ -267,6 +285,10 @@ export const intents: IntentPage[] = [
       image: heroBusinessOwners,
       imageAlt: "Confident small business owner in their workspace",
     },
+    quote: {
+      text: "I've advised business owners who built something remarkable, only to leave its future to chance. As an estate planning attorney, I make sure the business you worked so hard to build passes on the way you intend — without disputes, delays, or a forced sale.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
+    },
     faq: placeholderFaq("Common questions business owners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
@@ -298,6 +320,10 @@ export const intents: IntentPage[] = [
       secondaryCta: "Book a free consultation",
       image: heroDiySwitcher,
       imageAlt: "Person reviewing estate planning documents on a laptop at home",
+    },
+    quote: {
+      text: "I review a lot of DIY estate plans, and too many have gaps the owner never sees coming — wrong signatures, untitled assets, clauses that won't hold up. As an estate planning attorney, my job is to catch what a template can't and give you a plan that actually works.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     faq: placeholderFaq(
       "Common questions about using a DIY service like Trust & Will versus working with an estate planning attorney",
@@ -332,6 +358,10 @@ export const intents: IntentPage[] = [
       secondaryCta: "Book a free consultation",
       image: heroRetirement,
       imageAlt: "Relaxed retired couple enjoying coffee on a sunny porch",
+    },
+    quote: {
+      text: "Retirement is when your estate plan matters most, and when an outdated one does the most damage. As an estate planning attorney, I help retirees update beneficiaries, trustees, and documents so the plan reflects the life you have now — not the one you had decades ago.",
+      author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     faq: placeholderFaq("Common questions retirees have about updating their estate plan"),
     finalCta: {

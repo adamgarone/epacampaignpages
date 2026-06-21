@@ -70,11 +70,6 @@ export const whatYouGet = {
   ] satisfies PlanDocument[],
 };
 
-export const attorneyQuote: Quote = {
-  text: "As a father and an estate planning attorney I know the importance of having a plan to protect my kids future. I've seen the turmoil created when there's no plan in place - the cost, the time, the anguish when courts are making decisions for a family they don't know.",
-  author: "Christine N, Esq. — Estate Planning Attorney",
-};
-
 export const attorneyVideo: VideoSection = {
   eyebrow: "Meet your attorney",
   heading:
