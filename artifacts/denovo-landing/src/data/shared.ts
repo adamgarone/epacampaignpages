@@ -53,7 +53,7 @@ export const whatYouGet = {
     },
     {
       title: "Pour-over will",
-      body: "Captures any assets not in the trust and directs them correctly.",
+      body: "Captures any assets not in the trust and directs them to the beneficiaries you nominate.",
     },
     {
       title: "Guardianship designation",
