@@ -100,7 +100,7 @@ export const intents: IntentPage[] = [
     why: {
       eyebrow: "Why this matters",
       heading: "Most new parents mean to get to it. Most never do.",
-      body: "An estate plan is not something to add to the to-do list — it is the decision that determines who raises your child if something happens to you. Without a named guardian, a court decides. Without a trust, your assets could be tied up in probate for months while your family waits. The good news: it does not have to be complicated.",
+      body: "An estate plan is not something that can wait — it's the decision that determines who raises your child if something happens to you. Without a named guardian, a court decides. Without a trust, your assets could be tied up in court for months while your family waits.\n\nThe good news: you can easily protect against this starting right now.",
     },
     faq: {
       eyebrow: "Common questions",

@@ -71,7 +71,7 @@ export function WhyThisMatters({ why }: { why: WhyContent }) {
         <h2 className="font-display text-3xl font-bold leading-tight text-[hsl(var(--navy))] md:text-4xl">
           {why.heading}
         </h2>
-        <p className="mt-6 text-lg leading-relaxed text-[hsl(var(--muted-foreground))]">
+        <p className="mt-6 whitespace-pre-line text-lg leading-relaxed text-[hsl(var(--muted-foreground))]">
           {why.body}
         </p>
       </div>
