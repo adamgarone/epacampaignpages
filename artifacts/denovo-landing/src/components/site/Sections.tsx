@@ -12,42 +12,53 @@ import { CtaButtons } from "./CtaButtons";
 export function Hero({ hero }: { hero: HeroContent }) {
   return (
     <section id="start" className="bg-[hsl(var(--navy))] text-white">
-      <div className="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
-        <h1 className="font-display max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-tight md:text-7xl">
-          {hero.headline}
-        </h1>
-        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl">
-          {hero.subhead}
-        </p>
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+        <div>
+          <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight md:text-7xl">
+            {hero.headline}
+          </h1>
+          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl">
+            {hero.subhead}
+          </p>
 
-        <ul className="mt-9 flex flex-wrap gap-x-8 gap-y-3">
-          {hero.checklist.map((item) => (
-            <li key={item} className="flex items-center gap-2 text-sm text-white/85">
-              <svg
-                className="h-4 w-4 flex-none text-[hsl(var(--gold))]"
-                viewBox="0 0 20 20"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M4 10.5l3.5 3.5L16 5.5"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-              {item}
-            </li>
-          ))}
-        </ul>
+          <ul className="mt-9 flex flex-wrap gap-x-8 gap-y-3">
+            {hero.checklist.map((item) => (
+              <li key={item} className="flex items-center gap-2 text-sm text-white/85">
+                <svg
+                  className="h-4 w-4 flex-none text-[hsl(var(--gold))]"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 10.5l3.5 3.5L16 5.5"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+                {item}
+              </li>
+            ))}
+          </ul>
 
-        <CtaButtons
-          className="mt-11"
-          primaryLabel={hero.primaryCta}
-          secondaryLabel={hero.secondaryCta}
-          variant="hero"
-        />
+          <CtaButtons
+            className="mt-11"
+            primaryLabel={hero.primaryCta}
+            secondaryLabel={hero.secondaryCta}
+            variant="hero"
+          />
+        </div>
+
+        <div className="relative">
+          <img
+            src={hero.image}
+            alt={hero.imageAlt}
+            className="aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/10"
+            loading="eager"
+          />
+        </div>
       </div>
     </section>
   );

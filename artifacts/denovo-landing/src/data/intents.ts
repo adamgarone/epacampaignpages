@@ -1,9 +1,19 @@
+import heroNewParents from "@assets/generated_images/hero-new-parents.png";
+import heroNewlyMarried from "@assets/generated_images/hero-newly-married.png";
+import heroHomeowners from "@assets/generated_images/hero-homeowners.png";
+import heroAfterLoss from "@assets/generated_images/hero-after-loss.png";
+import heroBusinessOwners from "@assets/generated_images/hero-business-owners.png";
+import heroDiySwitcher from "@assets/generated_images/hero-diy-switcher.png";
+import heroRetirement from "@assets/generated_images/hero-retirement.png";
+
 export interface HeroContent {
   headline: string;
   subhead: string;
   checklist: string[];
   primaryCta: string;
   secondaryCta: string;
+  image: string;
+  imageAlt: string;
 }
 
 export interface WhyContent {
@@ -72,6 +82,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my family estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroNewParents,
+      imageAlt: "New parents holding their sleeping newborn at home",
     },
     why: {
       eyebrow: "Why this matters",
@@ -142,6 +154,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start our estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroNewlyMarried,
+      imageAlt: "Newly married couple relaxing together at home",
     },
     finalCta: {
       heading: "Don't wait for the right moment. The time to plan together is now.",
@@ -171,6 +185,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroHomeowners,
+      imageAlt: "Couple holding the keys to their new home",
     },
     finalCta: {
       heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
@@ -200,6 +216,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroAfterLoss,
+      imageAlt: "An adult child comforting their elderly parent at home",
     },
     finalCta: {
       heading: "Don't wait for the right moment. You already know why this matters.",
@@ -229,6 +247,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroBusinessOwners,
+      imageAlt: "Confident small business owner in their workspace",
     },
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
@@ -258,6 +278,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroDiySwitcher,
+      imageAlt: "Person reviewing estate planning documents on a laptop at home",
     },
     finalCta: {
       heading: "Don't settle for a template. Get a plan a real attorney stands behind.",
@@ -287,6 +309,8 @@ export const intents: IntentPage[] = [
       ],
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation",
+      image: heroRetirement,
+      imageAlt: "Relaxed retired couple enjoying coffee on a sunny porch",
     },
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",

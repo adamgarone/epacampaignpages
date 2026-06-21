@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "2UEbWwlharDdvSK_ejRc0"
+uri = "file://attached_assets/generated_images/hero-new-parents.png"
+type = "image"
+title = "hero new-parents"
+
+[[generated]]
+id = "2f2ZOq_-GNBoKdsdW_LE4"
+uri = "file://attached_assets/generated_images/hero-newly-married.png"
+type = "image"
+title = "hero newly-married"
+
+[[generated]]
+id = "ba0ZvaGJSrHIEmd9eLtOA"
+uri = "file://attached_assets/generated_images/hero-homeowners.png"
+type = "image"
+title = "hero homeowners"
+
+[[generated]]
+id = "j1ScGSQc7PBXZuXoFUAWe"
+uri = "file://attached_assets/generated_images/hero-after-loss.png"
+type = "image"
+title = "hero after-loss"
+
+[[generated]]
+id = "cRKF-ObEAoWXl1rVsbk0d"
+uri = "file://attached_assets/generated_images/hero-business-owners.png"
+type = "image"
+title = "hero business-owners"
+
+[[generated]]
+id = "ULeJRs9B6cEHHfdsnUswT"
+uri = "file://attached_assets/generated_images/hero-diy-switcher.png"
+type = "image"
+title = "hero diy-switcher"
+
+[[generated]]
+id = "fAh5ZjrghBscvhUfQVmuw"
+uri = "file://attached_assets/generated_images/hero-retirement.png"
+type = "image"
+title = "hero retirement"
