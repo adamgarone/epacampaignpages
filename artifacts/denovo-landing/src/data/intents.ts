@@ -85,7 +85,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Protect your children's future.",
       subhead:
-        "You became a parent. Now make sure your child is protected no matter what happens — with a complete estate plan reviewed by a licensed attorney.",
+        "Make sure your children are protected no matter what happens, with a complete estate plan reviewed and approved by <EPA name>, a licensed attorney in <state>.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Named guardian for your child",
