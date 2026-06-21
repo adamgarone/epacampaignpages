@@ -72,8 +72,7 @@ export const whatYouGet = {
 
 export const attorneyVideo: VideoSection = {
   eyebrow: "Meet your attorney",
-  heading:
-    "Every plan is personally reviewed by <EPA Name>, a licensed estate planning attorney in <State>",
+  heading: "Expert advise at every step from <EPA Name>",
   placeholder: "+ Add video from attorney",
   youtubeUrl: null,
 };
