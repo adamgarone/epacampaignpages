@@ -89,7 +89,7 @@ export const intents: IntentPage[] = [
       checklist: [
         "Licensed attorney reviews every plan",
         "Named guardian for your child",
-        "No office visit required",
+        "Create your plan online, on your time",
         "Complete in 2-4 evenings",
       ],
       primaryCta: "Start my family estate plan",
