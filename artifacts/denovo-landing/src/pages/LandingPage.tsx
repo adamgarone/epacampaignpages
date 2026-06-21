@@ -1,5 +1,4 @@
 import { IntentNav } from "@/components/site/IntentNav";
-import { SiteFooter } from "@/components/site/SiteFooter";
 import {
   Hero,
   WhyThisMatters,
@@ -34,7 +33,6 @@ export function LandingPage({ intent }: { intent: IntentPage }) {
         {intent.faq && <Faq faq={intent.faq} />}
         <FinalCtaSection cta={intent.finalCta} />
       </main>
-      <SiteFooter />
     </div>
   );
 }
