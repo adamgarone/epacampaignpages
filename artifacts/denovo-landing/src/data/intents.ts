@@ -1,0 +1,304 @@
+export interface HeroContent {
+  headline: string;
+  subhead: string;
+  checklist: string[];
+  primaryCta: string;
+  secondaryCta: string;
+}
+
+export interface WhyContent {
+  eyebrow: string;
+  heading: string;
+  body: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface FaqContent {
+  eyebrow: string;
+  heading: string;
+  items: FaqItem[];
+}
+
+export interface FinalCta {
+  heading: string;
+  subhead: string;
+  primaryCta: string;
+  secondaryCta: string;
+}
+
+export interface IntentPage {
+  index: string;
+  slug: string;
+  path: string;
+  navLabel: string;
+  eyebrow: string;
+  seoTitle: string;
+  seoDescription: string;
+  hero: HeroContent;
+  why?: WhyContent;
+  faq?: FaqContent;
+  finalCta: FinalCta;
+}
+
+const defaultChecklist = [
+  "Licensed attorney reviews every plan",
+  "No office visit required",
+  "Complete in 2-4 evenings",
+];
+
+export const intents: IntentPage[] = [
+  {
+    index: "01",
+    slug: "estate-planning-new-parents",
+    path: "/estate-planning-new-parents",
+    navLabel: "New Parent",
+    eyebrow: "Intent 01 — New Parent",
+    seoTitle: "Estate Planning for New Parents | Protect Your Child | DeNovo",
+    seoDescription:
+      "Protect your child from day one with a complete estate plan reviewed by a licensed attorney. Name a guardian, avoid probate, and finish in a few evenings.",
+    hero: {
+      headline: "Protect your child from day one.",
+      subhead:
+        "You became a parent. Now make sure your child is protected no matter what happens — with a complete estate plan reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Named guardian for your child",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my family estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    why: {
+      eyebrow: "Why this matters",
+      heading: "Most new parents mean to get to it. Most never do.",
+      body: "An estate plan is not something to add to the to-do list — it is the decision that determines who raises your child if something happens to you. Without a named guardian, a court decides. Without a trust, your assets could be tied up in probate for months while your family waits. The good news: it does not have to be complicated.",
+    },
+    faq: {
+      eyebrow: "Common questions",
+      heading: "Questions about your estate plan",
+      items: [
+        {
+          question: "If both parents die, who decides who raises our child?",
+          answer:
+            "Without a legally documented guardianship designation in your estate plan, a court decides — not your family, not your closest friends. The judge applies a \"best interests of the child\" standard, but they have no way of knowing your values, your parenting vision, or who your child already knows and trusts. A guardianship designation in your will puts that decision in writing, legally, before it is ever needed. It is the single most important document a new parent can create.",
+        },
+        {
+          question: "What happens to my child financially if I die without a will or trust?",
+          answer:
+            "Without a will or trust, your state's laws govern how your assets are distributed — and those laws were not written with your family in mind. If assets pass to a minor child, a court typically appoints a financial guardian to control that money until your child turns 18 or 21, at which point the full sum is released outright regardless of maturity. A revocable living trust lets you control when and how your child receives their inheritance, appoint a trustee you actually trust, and bypass the court process entirely.",
+        },
+        {
+          question: "Do new parents really need a trust, or is a will enough?",
+          answer:
+            "A will is better than nothing — but it goes through probate, which is a public court process that can take six to eighteen months and cost thousands in legal fees before your family accesses anything. A revocable living trust avoids probate entirely: assets transfer directly to your named beneficiaries, including a trustee managing funds for your child, without court involvement. For new parents, the trust also solves a problem a will cannot — it controls how and when your child receives money, not just who gets it.",
+        },
+        {
+          question: "How do I choose a guardian for my child, and what should I consider?",
+          answer:
+            "Choosing a guardian is a deeply personal decision. The legal standard is \"best interests of the child,\" but you know your child better than any court. Consider: shared values around education, discipline, and daily life; the depth of the existing relationship between the potential guardian and your child; geographic proximity and whether your child would need to change schools or leave their community; the guardian's financial stability; and whether they are genuinely willing and able to take on the role. Always have a direct conversation with the person before naming them. And always name a backup — circumstances change.",
+        },
+        {
+          question: "When should new parents create an estate plan — before or after the baby arrives?",
+          answer:
+            "Before, if possible. If not, within the first few months after birth. A child born without a guardianship designation in place has no legal protection if something happens to both parents in those early weeks. Waiting for the \"right time\" is the most common reason new parents delay — and the one most likely to result in a court deciding what happens to your child. The process does not have to be completed in one sitting. Most new parents complete their plan in two to four evenings using the DeNovo platform, working at their own pace.",
+        },
+        {
+          question: "What documents does a complete estate plan include for a new parent?",
+          answer:
+            "A complete estate plan for a new parent typically includes five documents. A revocable living trust, which holds your assets and controls how and when they pass to your child without going through probate. A pour-over will, which captures anything outside the trust and directs it correctly. A guardianship designation, which legally names who raises your child if you cannot. A durable power of attorney, which designates who manages your finances if you become incapacitated. And a healthcare directive, which documents your medical wishes so your family does not face those decisions alone. Each document serves a distinct purpose — together they create complete protection.",
+        },
+      ],
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. For new parents, this is it.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my family estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "02",
+    slug: "estate-planning-newly-married",
+    path: "/estate-planning-newly-married",
+    navLabel: "Newly Married",
+    eyebrow: "Intent 02 — Newly Married",
+    seoTitle: "Estate Planning for Newlyweds & Married Couples | DeNovo",
+    seoDescription:
+      "Just married? Protect what you're building together with a joint estate plan reviewed by a licensed attorney. No office visit required.",
+    hero: {
+      headline: "Protect what you're building together.",
+      subhead:
+        "You just got married. Make sure what you're building together is protected no matter what happens — with a complete estate plan reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Joint estate plan for couples",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start our estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. The time to plan together is now.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start our estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "03",
+    slug: "estate-planning-homeowners",
+    path: "/estate-planning-homeowners",
+    navLabel: "Home Purchase",
+    eyebrow: "Intent 03 — Home Purchase",
+    seoTitle: "Estate Planning for Homeowners | Keep Your Home Out of Probate | DeNovo",
+    seoDescription:
+      "Bought a home? Protect your biggest asset and keep it out of probate with a living trust reviewed by a licensed attorney. No office visit required.",
+    hero: {
+      headline: "Protect your home from probate.",
+      subhead:
+        "You bought a home. Make sure it passes to the people you choose — without probate — with a complete estate plan reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Keep your home out of probate",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. You just protected your biggest investment — now protect what it passes to.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "04",
+    slug: "estate-planning-after-loss-or-illness",
+    path: "/estate-planning-after-loss-or-illness",
+    navLabel: "Death / Illness",
+    eyebrow: "Intent 04 — Death in the Family / Illness",
+    seoTitle: "Estate Planning After a Loss or Diagnosis | DeNovo",
+    seoDescription:
+      "You've seen what happens without a plan. Put yours in place now with a complete estate plan reviewed by a licensed attorney. No office visit required.",
+    hero: {
+      headline: "You've seen what happens without a plan.",
+      subhead:
+        "You've lived through the consequence of no plan. Make sure your family never does — with a complete estate plan reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Get started today",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. You already know why this matters.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "05",
+    slug: "estate-planning-business-owners",
+    path: "/estate-planning-business-owners",
+    navLabel: "Business Owner",
+    eyebrow: "Intent 05 — Business Owner",
+    seoTitle: "Estate Planning for Business Owners & Entrepreneurs | DeNovo",
+    seoDescription:
+      "Protect what you've built. Business succession and estate planning reviewed by a licensed attorney. No office visit required.",
+    hero: {
+      headline: "Protect what you've built.",
+      subhead:
+        "Your business is part of your legacy. Make sure it's protected and passes on the way you intend — with a complete estate plan reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Business succession built in",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. You built it — now protect it.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "06",
+    slug: "attorney-reviewed-estate-plan",
+    path: "/attorney-reviewed-estate-plan",
+    navLabel: "DIY Switcher",
+    eyebrow: "Intent 06 — Attorney-Reviewed Estate Plan",
+    seoTitle: "Attorney-Reviewed Estate Plan | Better Than DIY Online Wills | DeNovo",
+    seoDescription:
+      "Not sure your online estate plan is right? Have it reviewed — or replaced — by a real licensed attorney, not a template. No office visit required.",
+    hero: {
+      headline: "Is your online plan actually right?",
+      subhead:
+        "You started a plan online. Have it reviewed — or replaced — by a real licensed estate planning attorney, not a template.",
+      checklist: [
+        "Reviewed by a licensed attorney",
+        "Real legal advice, not a template",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't settle for a template. Get a plan a real attorney stands behind.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+  {
+    index: "07",
+    slug: "estate-planning-retirement",
+    path: "/estate-planning-retirement",
+    navLabel: "Retirement",
+    eyebrow: "Intent 07 — Retirement / Empty Nesters",
+    seoTitle: "Estate Planning for Retirement & Empty Nesters | DeNovo",
+    seoDescription:
+      "Your life changed — your estate plan should too. Update beneficiaries, trustees, and your plan with a licensed attorney. No office visit required.",
+    hero: {
+      headline: "Your life changed. Your plan should too.",
+      subhead:
+        "Retirement, grown children, new assets. Update your estate plan to match your life now — reviewed by a licensed attorney.",
+      checklist: [
+        "Licensed attorney reviews every plan",
+        "Update beneficiaries and trustees",
+        "No office visit required",
+        "Complete in 2-4 evenings",
+      ],
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation",
+    },
+    finalCta: {
+      heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
+      subhead: "One button. One decision. Attorney-reviewed plans completed in days.",
+      primaryCta: "Start my estate plan",
+      secondaryCta: "Book a free consultation instead",
+    },
+  },
+];
+
+void defaultChecklist;
+
+export function getIntentBySlug(slug: string): IntentPage | undefined {
+  return intents.find((i) => i.slug === slug);
+}

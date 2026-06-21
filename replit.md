@@ -1,6 +1,6 @@
-# [Project name]
+# DeNovo Estate Planning — Landing Pages
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A set of 7 SEO/LLM-optimized landing pages for DeNovo, one per behavioral-intent search campaign (New Parent, Newly Married, Home Purchase, Death/Illness, Business Owner, DIY Switcher, Retirement). All pages share one template driven by per-page content data, so copy is easy to edit and template changes apply everywhere.
 
 ## Run & Operate
 
@@ -22,15 +22,24 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- All landing-page work is in `artifacts/denovo-landing` (Vite + React + wouter, light-mode only).
+- `src/data/intents.ts` — per-page content (hero, optional why/faq, final CTA, SEO). Source of truth for copy. Edit here to change page text.
+- `src/data/shared.ts` — template content identical across all pages (how-it-works, what-you-get, attorney quote, attorney video).
+- `src/components/site/` — template sections, nav, footer, CTA buttons.
+- `src/pages/LandingPage.tsx` — composes the template from one `IntentPage`.
+- `src/hooks/useSeo.ts` — sets document title/meta/canonical + JSON-LD (WebPage + FAQPage) at runtime.
+- Brand theme tokens are in `src/index.css` `:root` (navy/gold/cream palette).
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- One template, data-driven: every page renders from a single `IntentPage` object so template edits apply universally and copy edits stay in `intents.ts`.
+- `why` and `faq` sections are optional per page — pages 2-7 omit them gracefully until the user supplies copy, so no placeholder text is fabricated.
+- Client-side SPA (no SSR). Static SEO meta lives in `index.html`; per-route meta + JSON-LD is injected at runtime by `useSeo`.
+- Routing: `/` and `/estate-planning-new-parents` both render page 1; each campaign has its own slug route.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+7 behavioral-intent estate-planning landing pages with two CTAs ("Start my plan" + "Book a free consultation"), an intent tab nav, and shared trust sections. Page 1 (New Parent) has full copy incl. 6 FAQs; pages 2-7 have hero + shared sections pending user copy.
 
 ## User preferences
 
