@@ -49,7 +49,7 @@ export const whatYouGet = {
   documents: [
     {
       title: "Revocable living trust",
-      body: "Keeps your assets out of probate and transfers them directly to your family.",
+      body: "Keeps your assets out of court (probate) and transfers them directly and privately to your family.",
     },
     {
       title: "Pour-over will",
