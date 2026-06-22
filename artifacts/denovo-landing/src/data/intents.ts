@@ -339,7 +339,11 @@ export const intents: IntentPage[] = [
       text: "Some of the hardest moments I see come right after a death or a diagnosis, when a family is grieving and suddenly facing the court system instead of each other. As an estate planning attorney, I help you put the plan in place now so your loved ones are spared that later.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "Most people mean to get to it. Not everyone does.",
+      body: "You've just been reminded that time isn't guaranteed. The people who depend on you, the assets you've built, the wishes only you know — none of it is protected until it's in writing. Without a plan, a court steps in and makes decisions for a family it doesn't know. Getting your estate plan done now, while you have an opportunity to do it right, is the most important thing you can do for the people you love.",
+    },
     faq: placeholderFaq(
       "Common questions families have about estate planning after a loss or diagnosis",
     ),
