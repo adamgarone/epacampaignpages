@@ -457,7 +457,7 @@ export const intents: IntentPage[] = [
       ],
     },
     finalCta: {
-      heading: "Don't wait for the right moment. You built it — now protect it.",
+      heading: "You've made harder decisions than this. Make the one that protects everything else.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
