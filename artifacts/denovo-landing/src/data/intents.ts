@@ -491,7 +491,11 @@ export const intents: IntentPage[] = [
       text: "I review a lot of DIY estate plans, and too many have gaps the owner never sees coming — wrong signatures, untitled assets, clauses that won't hold up. As an estate planning attorney, my job is to catch what a template can't and give you a plan that actually works.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "The danger isn't having no plan. It's thinking you have one when you don't.",
+      body: "A DIY estate plan that hasn't been reviewed by a licensed attorney may have gaps you can't see — conflicting beneficiary designations, missing successor trustees, clauses that don't meet your state's requirements. The plan looks finished. The problems only show up when your family needs it most.",
+    },
     faq: placeholderFaq(
       "Common questions about using a DIY service like Trust & Will versus working with an estate planning attorney",
     ),
