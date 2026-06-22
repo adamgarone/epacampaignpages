@@ -1,4 +1,4 @@
-import heroNewParents from "@assets/generated_images/hero-new-parents.png";
+import heroNewParents from "@assets/generated_images/hero-new-parents.jpg";
 import heroNewlyMarried from "@assets/generated_images/hero-newly-married.png";
 import heroHomeowners from "@assets/generated_images/hero-homeowners.png";
 import heroAfterLoss from "@assets/generated_images/hero-after-loss.png";
