@@ -412,7 +412,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Confident small business owner in their workspace",
     },
     quote: {
-      text: "I've advised business owners who built something remarkable, only to leave its future to chance. As an estate planning attorney, I make sure the business you worked so hard to build passes on the way you intend — without disputes, delays, or a forced sale.",
+      text: "As a business owner, I know how much goes into building something from nothing. I also know exactly what happens when there's no plan — I've watched businesses that took decades to build unravel in months. The first estate plan I ever wrote was my own. It's what lets me focus on growing my practice knowing my partners, my team, and my family are protected.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
