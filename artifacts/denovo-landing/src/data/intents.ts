@@ -535,7 +535,42 @@ export const intents: IntentPage[] = [
       heading: "Whether you have a plan or not, retirement is the moment to get it right.",
       body: "If you have an estate plan, the version you created years ago was written for a different life — assets have grown, family structures have changed, and what made sense then may not reflect what you want today. If you don't have one yet, you now have more to protect than ever before. Either way, the gaps don't show up until after you're gone, when your family is left navigating decisions you would have made differently.",
     },
-    faq: placeholderFaq("Common questions retirees have about updating their estate plan"),
+    faq: {
+      eyebrow: "Common questions",
+      heading: "Common questions retirees have about updating their estate plan",
+      items: [
+        {
+          question: "Do I need an estate plan if I already have a will?",
+          answer:
+            "Having a will does not mean your estate plan is complete. A will only controls assets that go through the court process — it does not cover retirement accounts, life insurance policies, or jointly held property, which pass according to their own beneficiary designations. A will also becomes a public document after you die. A complete estate plan typically includes a living trust, updated beneficiary designations, a power of attorney, and a healthcare directive — working together to ensure everything you own reaches the right people in the right way.",
+        },
+        {
+          question: "How often should I update my estate plan after retirement?",
+          answer:
+            "You should review your estate plan every three to five years after retirement, and immediately after any major life change. The most common triggers include the death of a named trustee or beneficiary, a significant change in assets, a move to a new state, a change in family structure such as a divorce or new grandchildren, or a shift in your wishes about how your estate should be distributed. Retirement itself is one of the most important triggers — it is the moment most financial advisors recommend a full estate plan review.",
+        },
+        {
+          question: "What happens to my retirement accounts when I die?",
+          answer:
+            "Your retirement accounts — including IRAs, 401(k)s, and pension plans — do not pass through your will or living trust. They transfer directly to whoever is named as beneficiary on the account, regardless of what your estate plan says. If your beneficiary designations are outdated, name a deceased person, or conflict with your trust, your retirement assets may not reach the people you intended. An estate plan review ensures your beneficiary designations are current, correctly structured, and aligned with the rest of your plan.",
+        },
+        {
+          question: "How do I leave my estate to my children equally and fairly?",
+          answer:
+            "Leaving your estate to your children equally and fairly requires more than splitting assets down the middle. Equal distribution on paper can create unequal outcomes depending on asset type, tax treatment, and family circumstances. A living trust gives you precise control over how, when, and under what conditions each beneficiary receives their share. Your attorney can structure distributions to account for differences in your children's financial situations, any prior gifts you've made, and assets that are difficult to divide equally such as property or a family business.",
+        },
+        {
+          question: "What is the difference between a trustee and a beneficiary?",
+          answer:
+            "A trustee and a beneficiary play different roles in your estate plan. A trustee is the person or institution responsible for managing and distributing the assets held in your trust according to your instructions. A beneficiary is the person who receives those assets. You can name yourself as trustee while you are alive and capable, with a successor trustee who takes over when you die or become incapacitated. Choosing the right trustee is one of the most important decisions in your estate plan — it determines how faithfully your wishes are carried out.",
+        },
+        {
+          question: "Should I include charitable giving in my estate plan?",
+          answer:
+            "Including charitable giving in your estate plan is one of the most tax-efficient ways to support causes you care about while managing what your estate passes to your heirs. Options include naming a charity as a direct beneficiary of your trust or retirement accounts, establishing a charitable remainder trust that provides income during your lifetime, or making specific bequests in your will. Your attorney can structure charitable giving within your plan to reflect your values, minimize estate taxes where applicable, and ensure the right balance between generosity and provision for your family.",
+        },
+      ],
+    },
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
