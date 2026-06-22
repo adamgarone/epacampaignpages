@@ -496,9 +496,49 @@ export const intents: IntentPage[] = [
       heading: "The risk is your online plan doesn't cover your specific needs.",
       body: "A DIY estate plan that hasn't been reviewed by a licensed attorney may have gaps you can't see — conflicting beneficiary designations, missing successor trustees, clauses that don't meet your state's requirements. The plan looks finished. The problems only show up when your family needs it most.",
     },
-    faq: placeholderFaq(
-      "Common questions about using a DIY service like Trust & Will versus working with an estate planning attorney",
-    ),
+    faq: {
+      eyebrow: "Common questions",
+      heading:
+        "Common questions about using a DIY service like Trust & Will versus working with an estate planning attorney",
+      items: [
+        {
+          question:
+            "Is a DIY estate plan from LegalZoom, Trust & Will, or Rocket Lawyer legally valid?",
+          answer:
+            "A DIY estate plan from LegalZoom, Trust & Will, or Rocket Lawyer may be legally valid, but validity and adequacy are two different things. A document can meet the basic requirements for execution — signatures, witnesses, notarization — and still have gaps that create serious problems for your family. Whether your trust was properly funded, whether your beneficiary designations align with your plan, and whether your documents meet your specific state's requirements are questions a template cannot answer. A licensed attorney review is the only way to know if your plan actually does what you think it does.",
+        },
+        {
+          question:
+            "What does an attorney review of a LegalZoom, Trust & Will, or Rocket Lawyer estate plan actually include?",
+          answer:
+            "An attorney review of a DIY estate plan from LegalZoom, Trust & Will, or Rocket Lawyer includes a comprehensive assessment of every decision you've made — not just whether the documents were executed correctly. Your attorney checks whether your trust has been properly funded, whether your beneficiary designations are consistent with your trust and your intentions, whether your powers of attorney and healthcare directives meet your state's legal requirements, and whether there are gaps that a template wouldn't have flagged. The goal is to confirm your plan works for your specific family, your specific assets, and your specific state.",
+        },
+        {
+          question:
+            "What are the most common mistakes in LegalZoom, Trust & Will, and Rocket Lawyer estate plans?",
+          answer:
+            "The most common mistakes in DIY estate plans from LegalZoom, Trust & Will, and Rocket Lawyer fall into three categories. First, an unfunded trust — a trust that was created but never had assets transferred into it, meaning it provides no protection at all. Second, conflicting beneficiary designations — retirement accounts or life insurance policies that name different beneficiaries than the trust, overriding your intentions. Third, missing or inadequate provisions — guardianship clauses that don't account for every scenario, successor trustees who were never properly named, or documents that don't meet your state's specific legal requirements. None of these errors are visible in the document itself. They only surface when your family needs the plan to work.",
+        },
+        {
+          question:
+            "Can an attorney fix or update my existing LegalZoom, Trust & Will, or Rocket Lawyer estate plan?",
+          answer:
+            "An attorney can review, fix, and update an existing estate plan from LegalZoom, Trust & Will, or Rocket Lawyer in most cases. Depending on what the review reveals, your attorney may recommend specific amendments to your trust, updates to your beneficiary designations, or in some cases a full replacement of documents that have significant gaps. The review itself determines what is needed. In many cases, targeted updates are sufficient — but the review is essential to knowing which path is right for your situation.",
+        },
+        {
+          question:
+            "Is attorney-guided estate planning more expensive than LegalZoom, Trust & Will, or Rocket Lawyer?",
+          answer:
+            "Attorney-guided estate planning through an online platform is significantly more affordable than traditional law firm fees, while providing the legal review and personalized advice that LegalZoom, Trust & Will, and Rocket Lawyer cannot. The cost of an unreviewed DIY plan that has gaps is almost always higher — measured in legal fees, court costs, and family stress when those gaps surface after you're gone. The question isn't whether you can afford an attorney review. It's whether your family can afford what happens without one.",
+        },
+        {
+          question:
+            "How do I know if my LegalZoom, Trust & Will, or Rocket Lawyer trust has been properly funded?",
+          answer:
+            "Your trust from LegalZoom, Trust & Will, or Rocket Lawyer has been properly funded when the assets you intend it to cover — your home, bank accounts, investment accounts, and other property — have been legally transferred into the name of the trust. A trust that exists on paper but holds no assets provides no protection. It does not avoid the court process and does not control how those assets are distributed. Your attorney will review which assets are in your trust, which are not, and what steps are needed to fund it correctly based on your specific situation.",
+        },
+      ],
+    },
     finalCta: {
       heading: "Don't settle for a template. Get a plan a real attorney stands behind.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
