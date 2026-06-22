@@ -263,7 +263,11 @@ export const intents: IntentPage[] = [
       text: "Your home is likely the biggest asset you'll ever own. As an estate planning attorney, I've watched families lose months and real money to probate over a house that a simple trust would have passed on instantly. Protecting it is one of the easiest wins in planning.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "You just made one of the biggest financial decision of your life. This is the right time to protect it.",
+      body: "Without an estate plan, your property doesn't pass directly to your family — it enters a court process first. That can take over a year, cost thousands, and leave your family in limbo over a home they may need right now. A living trust removes the court from the equation. Your home goes where you choose, when you choose.",
+    },
     faq: {
       eyebrow: "Common questions",
       heading: "Common questions new homeowners have about their estate plan",
