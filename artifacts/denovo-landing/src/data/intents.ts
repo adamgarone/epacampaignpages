@@ -514,7 +514,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Your retirement is planned. Is your legacy?",
       subhead:
-        "Retirement, grown children, new assets. Update your estate plan to match your life now — reviewed by a licensed attorney.",
+        "Most people spend decades planning for retirement and very little time planning what happens after. Your assets have grown, your family has changed, and the wishes you have today may not be reflected in a plan you set up years ago — or never set up at all. There's no better moment than this one to get it right.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Update beneficiaries and trustees",
