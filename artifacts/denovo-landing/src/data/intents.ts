@@ -2,7 +2,7 @@ import heroNewParents from "@assets/generated_images/hero-new-parents.jpg";
 import heroNewlyMarried from "@assets/generated_images/hero-newly-married.jpg";
 import heroHomeowners from "@assets/generated_images/hero-homeowners.jpg";
 import heroAfterLoss from "@assets/generated_images/hero-after-loss.jpg";
-import heroBusinessOwners from "@assets/generated_images/hero-business-owners.png";
+import heroBusinessOwners from "@assets/generated_images/hero-business-owners.jpg";
 import heroDiySwitcher from "@assets/generated_images/hero-diy-switcher.png";
 import heroRetirement from "@assets/generated_images/hero-retirement.jpg";
 import type { Quote } from "@/data/shared";
