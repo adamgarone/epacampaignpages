@@ -420,7 +420,42 @@ export const intents: IntentPage[] = [
       heading: "Most business owners have a plan for everything except this.",
       body: "Without an estate plan that accounts for your business, one unexpected event could leave your partners without a legal path forward, your employees without certainty, and your family without the protection they deserve. The business you've spent years building could be forced into a court process — or simply fall apart. Getting your plan in place now means the people who depend on you, and everything you've built, are protected no matter what happens next.",
     },
-    faq: placeholderFaq("Common questions business owners have about their estate plan"),
+    faq: {
+      eyebrow: "Common questions",
+      heading: "Common questions business owners have about their estate plan",
+      items: [
+        {
+          question: "Does my business need to be included in my estate plan?",
+          answer:
+            "Your business needs to be included in your estate plan because without it, there is no legal framework for what happens to your ownership interest when you die or become incapacitated. Depending on your business structure, your interest could be frozen, forced into a court process, or distributed in ways that conflict with your intentions. An estate plan that accounts for your business ensures ownership transfers clearly, on your terms, without disrupting operations or leaving your partners and family in legal uncertainty.",
+        },
+        {
+          question: "What happens to my business if I die without an estate plan?",
+          answer:
+            "If you die without an estate plan, what happens to your business depends on your structure and your state's laws, not your wishes. In a partnership or multi-owner LLC, your interest may be subject to a court process before it can be transferred or sold. Your family may have no legal ability to manage or liquidate your ownership. Your partners may have no path forward. The business you built could face operational paralysis at exactly the moment it needs clear leadership.",
+        },
+        {
+          question: "What is a business succession plan and do I need one?",
+          answer:
+            "A business succession plan is a legal document that defines what happens to your business when you die, become incapacitated, or exit the business. It covers who takes over, under what conditions, how ownership transfers, and at what value. Every business owner needs one, regardless of size. Without it, the people you leave behind — partners, family, employees — have no legal roadmap and no protection from the decisions a court will make in the absence of one.",
+        },
+        {
+          question: "What is a buy-sell agreement and how does it relate to my estate plan?",
+          answer:
+            "A buy-sell agreement is a legally binding contract between business owners that governs what happens to an ownership interest if one owner dies, becomes incapacitated, or exits the business. It determines who can buy that interest, at what price, and on what terms. A buy-sell agreement must align with your estate plan — if they conflict, your family and your partners could end up in a legal dispute at the worst possible time. An estate planning attorney reviews both documents together to ensure they work as a single, coherent plan.",
+        },
+        {
+          question: "Can my family inherit and run my business after I die?",
+          answer:
+            "Your family can inherit and run your business after you die, but only if your estate plan explicitly provides for it. Without a succession plan, your family may face legal, financial, and operational barriers to continuing or selling the business. If you have business partners, they may have rights that override your family's interests depending on your operating agreement. A properly structured estate plan defines exactly what your family inherits, what authority they have, and what options are available to them.",
+        },
+        {
+          question: "How does my business structure affect my estate plan?",
+          answer:
+            "Your business structure directly affects how your ownership interest is treated in your estate plan. An LLC, S-Corp, partnership, and sole proprietorship each have different rules for ownership transfer, succession, and tax treatment. What works for one structure can create serious problems in another. An estate planning attorney reviews your specific business structure as part of building your plan, ensuring your personal estate and your business interests are aligned and legally sound from day one.",
+        },
+      ],
+    },
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
