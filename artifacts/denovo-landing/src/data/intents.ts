@@ -527,7 +527,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Relaxed retired couple enjoying coffee on a sunny porch",
     },
     quote: {
-      text: "Retirement is when your estate plan matters most, and when an outdated one does the most damage. As an estate planning attorney, I help retirees update beneficiaries, trustees, and documents so the plan reflects the life you have now — not the one you had decades ago.",
+      text: "Retirement is when I see the biggest gap between what people have built and what they've actually protected. Some have a plan written twenty years ago that no longer fits their life. Many have nothing at all. Either way, this is exactly the right moment to make sure everything you've built reaches the people you love.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
