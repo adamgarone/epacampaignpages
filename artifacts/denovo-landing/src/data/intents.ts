@@ -321,7 +321,7 @@ export const intents: IntentPage[] = [
     seoDescription:
       "You've seen what happens without a plan. Put yours in place now with a complete estate plan reviewed by a licensed attorney. No office visit required.",
     hero: {
-      headline: "You've seen what happens without a plan.",
+      headline: "Some moments make you see everything differently.",
       subhead:
         "You've lived through the consequence of no plan. Make sure your family never does — with a complete estate plan reviewed by a licensed attorney.",
       checklist: [
