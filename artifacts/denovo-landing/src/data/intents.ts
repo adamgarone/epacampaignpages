@@ -512,7 +512,7 @@ export const intents: IntentPage[] = [
     seoDescription:
       "Your life changed — your estate plan should too. Update beneficiaries, trustees, and your plan with a licensed attorney. No office visit required.",
     hero: {
-      headline: "Your life changed. Your plan should too.",
+      headline: "Your retirement is planned. Is your legacy?",
       subhead:
         "Retirement, grown children, new assets. Update your estate plan to match your life now — reviewed by a licensed attorney.",
       checklist: [
