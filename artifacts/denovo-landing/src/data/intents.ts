@@ -245,7 +245,7 @@ export const intents: IntentPage[] = [
     seoDescription:
       "Bought a home? Protect your biggest asset and keep it out of probate with a living trust reviewed by a licensed attorney. No office visit required.",
     hero: {
-      headline: "Protect your home from probate.",
+      headline: "Most homeowners assume their family inherits their home. Most are wrong.",
       subhead:
         "You bought a home. Make sure it passes to the people you choose — without probate — with a complete estate plan reviewed by a licensed attorney.",
       checklist: [
