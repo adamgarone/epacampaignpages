@@ -415,7 +415,11 @@ export const intents: IntentPage[] = [
       text: "I've advised business owners who built something remarkable, only to leave its future to chance. As an estate planning attorney, I make sure the business you worked so hard to build passes on the way you intend — without disputes, delays, or a forced sale.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "Most business owners have a plan for everything except this.",
+      body: "Without an estate plan that accounts for your business, one unexpected event could leave your partners without a legal path forward, your employees without certainty, and your family without the protection they deserve. The business you've spent years building could be forced into a court process — or simply fall apart. Getting your plan in place now means the people who depend on you, and everything you've built, are protected no matter what happens next.",
+    },
     faq: placeholderFaq("Common questions business owners have about their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. You built it — now protect it.",
