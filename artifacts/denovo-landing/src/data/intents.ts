@@ -399,7 +399,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Protect what you've built.",
       subhead:
-        "You've spent years building your business. Make sure it's protected and passes on the way you intend.",
+        "You've spent years building your business. Make sure it's protected and passes on exactly the way you intend, with a complete estate plan reviewed and approved by <EPA name>, a licensed attorney in <state>.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Business succession built in",
