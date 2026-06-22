@@ -10,7 +10,7 @@ export function Hero({ hero }: { hero: HeroContent }) {
     <section id="start" className="bg-[hsl(var(--navy))] text-white">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
-          <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight md:text-7xl">
+          <h1 className="font-display text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
             {hero.headline}
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl">
