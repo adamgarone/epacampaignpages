@@ -527,7 +527,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Relaxed retired couple enjoying coffee on a sunny porch",
     },
     quote: {
-      text: "Retirement is when I see the biggest gap between what people have built and what they've actually protected. Some have a plan written twenty years ago that no longer fits their life. Many have nothing at all. Either way, this is exactly the right moment to make sure everything you've built reaches the people you love.",
+      text: "Retirement is when I see the biggest gap between what people have built and what they've actually protected. Some have a plan written twenty years ago that no longer fits their life. Some have nothing at all. Either way, this is exactly the right moment to make sure everything you've built eventually goes to the people you love.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
