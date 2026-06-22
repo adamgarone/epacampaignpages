@@ -530,7 +530,11 @@ export const intents: IntentPage[] = [
       text: "Retirement is when your estate plan matters most, and when an outdated one does the most damage. As an estate planning attorney, I help retirees update beneficiaries, trustees, and documents so the plan reflects the life you have now — not the one you had decades ago.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
-    why: placeholderWhy(),
+    why: {
+      eyebrow: "Why this matters",
+      heading: "Whether you have a plan or not, retirement is the moment to get it right.",
+      body: "If you have an estate plan, the version you created years ago was written for a different life — assets have grown, family structures have changed, and what made sense then may not reflect what you want today. If you don't have one yet, you now have more to protect than ever before. Either way, the gaps don't show up until after you're gone, when your family is left navigating decisions you would have made differently.",
+    },
     faq: placeholderFaq("Common questions retirees have about updating their estate plan"),
     finalCta: {
       heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
