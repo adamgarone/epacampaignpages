@@ -260,7 +260,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Couple holding the keys to their new home",
     },
     quote: {
-      text: "Your home is likely the biggest asset you'll ever own. As an estate planning attorney, I've watched families lose months and real money to probate over a house that a simple trust would have passed on instantly. Protecting it is one of the easiest wins in planning.",
+      text: "As a homeowner and an estate planning attorney, I've seen what happens when there's no plan. Families waiting months to years to access a house they're supposed to inherit. Legal fees eating into the equity someone spent years building. A simple trust would have prevented all of it.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
