@@ -323,7 +323,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Some moments make you see everything differently.",
       subhead:
-        "You've lived through the consequence of no plan. Make sure your family never does — with a complete estate plan reviewed by a licensed attorney.",
+        "A loss. A diagnosis. A conversation you weren't ready for. Whatever brought you here, one thing is clear: the people who depend on you need a plan in place. Start your estate plan today, reviewed by a licensed attorney, so everything you've built goes exactly where it should.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Get started today",
