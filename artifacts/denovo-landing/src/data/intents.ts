@@ -323,7 +323,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Some moments make you see everything differently.",
       subhead:
-        "A loss. A diagnosis. A conversation you weren't ready for. Whatever brought you here, one thing is clear: the people who depend on you need a plan in place. Start your estate plan today, reviewed by a licensed attorney, so everything you've built goes exactly where it should.",
+        "A loss. A diagnosis. A conversation you weren't ready for. The people who depend on you need a plan in place. Make sure everything you've built goes exactly where it should, reviewed and approved by <EPA name>, a licensed attorney in <state>.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Get started today",
