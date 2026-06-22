@@ -8,7 +8,7 @@ import { CtaButtons } from "./CtaButtons";
 export function Hero({ hero }: { hero: HeroContent }) {
   return (
     <section id="start" className="bg-[hsl(var(--navy))] text-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-stretch gap-12 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
           <h1 className="font-display text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
             {hero.headline}
@@ -47,11 +47,11 @@ export function Hero({ hero }: { hero: HeroContent }) {
           />
         </div>
 
-        <div className="relative">
+        <div className="relative min-h-[20rem] lg:min-h-0">
           <img
             src={hero.image}
             alt={hero.imageAlt}
-            className="aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/10"
+            className="h-full max-h-[34rem] w-full rounded-2xl object-cover shadow-2xl ring-1 ring-white/10"
             loading="eager"
           />
         </div>
