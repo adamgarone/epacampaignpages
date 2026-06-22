@@ -344,9 +344,42 @@ export const intents: IntentPage[] = [
       heading: "Most people mean to get to it. Not everyone does.",
       body: "You've just been reminded that time isn't guaranteed. The people who depend on you, the assets you've built, the wishes only you know — none of it is protected until it's in writing. Without a plan, a court steps in and makes decisions for a family it doesn't know. Getting your estate plan done now, while you have an opportunity to do it right, is the most important thing you can do for the people you love.",
     },
-    faq: placeholderFaq(
-      "Common questions families have about estate planning after a loss or diagnosis",
-    ),
+    faq: {
+      eyebrow: "Common questions",
+      heading: "Common questions families have about estate planning after a loss or diagnosis",
+      items: [
+        {
+          question: "What happens to someone's assets if they die without a will or estate plan?",
+          answer:
+            "When someone dies without a will or estate plan, their assets are distributed according to their state's intestacy laws, not according to their wishes. A court decides who inherits the home, the savings, and everything else — and the process can take months or longer while the family waits. The people the deceased intended to provide for may receive nothing, or far less than intended, depending on how the state's rules apply to their specific family structure.",
+        },
+        {
+          question: "How long does it take to settle an estate after someone dies?",
+          answer:
+            "Settling an estate after someone dies typically takes six to eighteen months, and often longer when there is no trust in place. The timeline depends on whether the estate goes through the court process, the complexity of the assets, and whether family members are in agreement. A living trust, established before death, can bypass that process entirely and transfer assets to the right people in a matter of weeks.",
+        },
+        {
+          question: "Do I need an estate plan if I'm young or don't have many assets?",
+          answer:
+            "You need an estate plan regardless of age or asset level, because an estate plan isn't only about wealth — it's about who makes decisions for you if you can't. Without one, a court appoints someone to manage your finances and healthcare if you become incapacitated. It also determines who raises your children if you have them. The value of a plan isn't measured in dollars. It's measured in the decisions you've already made for the people who depend on you.",
+        },
+        {
+          question: "Can I create an estate plan even after a serious illness diagnosis?",
+          answer:
+            "You can create an estate plan after a serious illness diagnosis in most cases. The legal requirement is mental capacity, not physical health. Acting as soon as possible after a diagnosis ensures you have the fullest range of options and the time to make considered decisions with your attorney. Waiting until capacity becomes uncertain removes those options. Most people are able to complete a plan within a few evenings through a guided online platform with licensed attorney review.",
+        },
+        {
+          question: "What's the difference between a will and a living trust — and which do I need?",
+          answer:
+            "A will and a living trust both document your wishes, but they work differently after you die. A will goes through the court process before anything can be distributed, which takes time, costs money, and becomes part of the public record. A living trust bypasses that process entirely — assets transfer directly to the people you've named, without court involvement, often within weeks. Most people who own a home, have children, or want to avoid a lengthy legal process after their death benefit from having both.",
+        },
+        {
+          question: "How do I start an estate plan when I'm already dealing with grief or a health crisis?",
+          answer:
+            "Starting an estate plan while grieving or managing a health crisis feels overwhelming, but the process doesn't have to be. A guided online platform lets you work at your own pace — evenings, weekends, whenever you have the capacity — with a licensed estate planning attorney available by secure message to answer questions as they come up. Most people complete their plan in two to four sessions. The hardest part is starting. Everything after that is just steps.",
+        },
+      ],
+    },
     finalCta: {
       heading: "Don't wait for the right moment. You already know why this matters.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
