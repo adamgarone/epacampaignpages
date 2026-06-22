@@ -572,7 +572,7 @@ export const intents: IntentPage[] = [
       ],
     },
     finalCta: {
-      heading: "Don't wait for the right moment. This chapter deserves a plan that fits it.",
+      heading: "You planned for retirement. Now plan what your legacy looks like.",
       subhead: "Attorney-reviewed and approved plans completed in days.",
       primaryCta: "Start my estate plan",
       secondaryCta: "Book a free consultation instead",
