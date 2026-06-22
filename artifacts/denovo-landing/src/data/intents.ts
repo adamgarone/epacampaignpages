@@ -488,7 +488,7 @@ export const intents: IntentPage[] = [
       imageAlt: "Person reviewing estate planning documents on a laptop at home",
     },
     quote: {
-      text: "I review a lot of cheap, DIY estate plans from Trust & Will and others. The documents are  basic templates and don't cater for the specific needs of my customers which creates real gaps. A trust that was never funded. Beneficiary designations that contradict the plan. A guardianship clause that doesn't account for every scenario. These aren't form errors. They're judgment calls that a platform can't make and only a licensed attorney can. My job is to make sure your plan actually protects you and your family.",
+      text: "I review a lot of DIY estate plans from Trust & Will and others. The documents are basic templates — they don't account for the specific needs of each person, and that creates real gaps. A trust that was never funded. Beneficiary designations that lack critical detail. These aren't form errors. They're judgment calls that a platform can't make. Only a licensed attorney, working directly with you, can.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
