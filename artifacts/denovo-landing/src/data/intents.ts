@@ -247,7 +247,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Most homeowners assume their family inherits their home. Most are wrong.",
       subhead:
-        "Without an estate plan, your home doesn't automatically pass to the people you love. It goes through a court process that can take months, cost thousands, and stress your family at the worst possible time.",
+        "Without an estate plan, your home doesn't automatically pass to the people you love. It enters a court process that can take months and cost thousands — reviewed and approved by <EPA name>, a licensed attorney in <state>, a living trust changes that.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Keep your home out of probate",
