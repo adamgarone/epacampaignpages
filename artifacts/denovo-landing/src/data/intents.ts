@@ -4,7 +4,7 @@ import heroHomeowners from "@assets/generated_images/hero-homeowners.jpg";
 import heroAfterLoss from "@assets/generated_images/hero-after-loss.jpg";
 import heroBusinessOwners from "@assets/generated_images/hero-business-owners.png";
 import heroDiySwitcher from "@assets/generated_images/hero-diy-switcher.png";
-import heroRetirement from "@assets/generated_images/hero-retirement.png";
+import heroRetirement from "@assets/generated_images/hero-retirement.jpg";
 import type { Quote } from "@/data/shared";
 
 export interface HeroContent {
