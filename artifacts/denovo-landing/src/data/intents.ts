@@ -473,7 +473,7 @@ export const intents: IntentPage[] = [
     seoDescription:
       "Not sure your online estate plan is right? Have it reviewed — or replaced — by a real licensed attorney, not a template. No office visit required.",
     hero: {
-      headline: "Is your online plan actually right?",
+      headline: "Is your online estate plan actually right?",
       subhead:
         "You started a plan online. Have it reviewed — or replaced — by a real licensed estate planning attorney, not a template.",
       checklist: [
