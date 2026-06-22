@@ -493,7 +493,7 @@ export const intents: IntentPage[] = [
     },
     why: {
       eyebrow: "Why this matters",
-      heading: "The danger isn't having no plan. It's thinking you have one when you don't.",
+      heading: "The risk is your online plan doesn't cover your specific needs.",
       body: "A DIY estate plan that hasn't been reviewed by a licensed attorney may have gaps you can't see — conflicting beneficiary designations, missing successor trustees, clauses that don't meet your state's requirements. The plan looks finished. The problems only show up when your family needs it most.",
     },
     faq: placeholderFaq(
