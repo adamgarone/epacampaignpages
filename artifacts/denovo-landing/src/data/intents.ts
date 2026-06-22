@@ -336,7 +336,7 @@ export const intents: IntentPage[] = [
       imageAlt: "An adult child comforting their elderly parent at home",
     },
     quote: {
-      text: "Some of the hardest moments I see come right after a death or a diagnosis, when a family is grieving and suddenly facing the court system instead of each other. As an estate planning attorney, I help you put the plan in place now so your loved ones are spared that later.",
+      text: "I've sat across from families who are already going through the hardest thing they've ever faced — and then had to tell them the estate wasn't protected. The grief doesn't stop. The legal process doesn't care. Getting your plan in place now is the one thing that lets your family focus on each other when it matters most.",
       author: "<EPA name>, Esq. — Estate Planning Attorney",
     },
     why: {
