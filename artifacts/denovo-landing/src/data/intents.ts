@@ -475,7 +475,7 @@ export const intents: IntentPage[] = [
     hero: {
       headline: "Is your online estate plan actually right?",
       subhead:
-        "Online estate planning platforms give you a form to complete. They can't tell you if it's right for your situation or your family. Get both the convenience of online service and the certainty of a real attorney, with a complete estate plan reviewed and approved by <EPA name>, a licensed attorney in <state>.",
+        "Online estate planning platforms provide you a form to complete. They can't tell you if it's right for your situation and your family. Get both the convenience of an online service with the expert guidance and approval by <EPA name>, a licensed attorney in <state>.",
       checklist: [
         "Licensed attorney reviews every plan",
         "Real legal advice, not a template",
